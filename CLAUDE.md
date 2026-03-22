@@ -63,8 +63,12 @@ JWT sessions in HTTP-only cookies (`auth-token`). Server actions in `src/actions
 
 ### Database
 
-Prisma with SQLite (`prisma/dev.db`). Two models: `User` and `Project`. Projects have an optional `userId` to support anonymous sessions. Schema is in `prisma/schema.prisma`.
+Prisma with SQLite (`prisma/dev.db`). Two models: `User` and `Project`. Projects have an optional `userId` to support anonymous sessions. Schema is in `prisma/schema.prisma`. Always reference this file when you need to understand the structure of data stored in the database.
 
 ### Path Aliases
 
 `@/*` maps to `./src/*` (configured in `tsconfig.json` and respected by Vitest via `vite-tsconfig-paths`).
+
+### Code Style
+
+Use comments sparingly. Only comment complex or non-obvious code.
